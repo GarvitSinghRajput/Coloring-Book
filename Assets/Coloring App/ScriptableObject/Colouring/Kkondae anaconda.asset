@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeeba088e9734b52b7279b8b4a9691d7, type: 3}
+  m_Name: Kkondae anaconda
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: 2739749445f89f848847d5c4e2e409e0, type: 3}
+  Name: Kkondae anaconda
+  EditedSprite: 
+  JsonData: 
+  StickerBook: {fileID: 21300000, guid: 4e0515c33fa3ac34cbfef0067b132901, type: 3}
+  StickerName: "\uC544\uB098\uAF30\uB300"
+  Texture2D: {fileID: 0}
+  characterCardEng: {fileID: 0}
+  characterCardKor: {fileID: 0}
+  nameColor: {r: 0.6156863, g: 0.49803925, b: 0.882353, a: 1}

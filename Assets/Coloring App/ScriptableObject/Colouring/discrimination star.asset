@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeeba088e9734b52b7279b8b4a9691d7, type: 3}
+  m_Name: discrimination star
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: af3fa1b7712315d4d817445bf978b7c6, type: 3}
+  Name: discrimination star
+  EditedSprite: 
+  JsonData: 
+  StickerBook: {fileID: 21300000, guid: 2a8d0341a40f5df459d3c2a96096fae1, type: 3}
+  StickerName: "\uCC28\uBCC4"
+  Texture2D: {fileID: 0}
+  characterCardEng: {fileID: 0}
+  characterCardKor: {fileID: 0}
+  nameColor: {r: 1, g: 0.46274513, b: 0.023529414, a: 1}

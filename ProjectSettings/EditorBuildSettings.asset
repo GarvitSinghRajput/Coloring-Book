@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Coloring App/Scene/Splash Screen.unity
+    guid: 264a136bac7c33346ad1e5305616e1fc
+  - enabled: 1
+    path: Assets/Coloring App/Scene/MainMenu.unity
+    guid: c7f7f288ef0a8c041bebb8945c27e6d9
+  - enabled: 1
+    path: Assets/Coloring App/Scene/Drawing.unity
+    guid: 2e789b07649d93b4c8cacdadb6c048da
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 11936bf2d96023742a21185b5f073085,
+      type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: b86266156850e604b943a6736a35b8df,
+      type: 2}

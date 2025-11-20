@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: c1552131ba6c45a4a878a48d1033dc51
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - IBM Plex Sans KR
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: b1d0c0d8b114593478c927a04d455872, type: 3}
+  - {fileID: 12800000, guid: 70ec3d4113efa3c4aad61a1f2921dd6b, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

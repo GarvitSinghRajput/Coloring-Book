@@ -1,0 +1,1081 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: TextTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 24e6924815a6c9346a623c33a2bb3474, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2890081132544
+    m_Localized: Sign Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3791990710272
+    m_Localized: "We need your agreement to use this application\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4531798827008
+    m_Localized: Agree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5980746309632
+    m_Localized: "Terms & Conditions agreement \r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7376539377664
+    m_Localized: "Privacy agreement \r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7576821587968
+    m_Localized: "Marketing agreement\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7861061181440
+    m_Localized: Email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8021552029696
+    m_Localized: Phone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8255258648576
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8745958662144
+    m_Localized: Email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10799653478400
+    m_Localized: Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11020340977664
+    m_Localized: Confirm Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11930811129856
+    m_Localized: "Finished\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18470993551360
+    m_Localized: Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18772463345664
+    m_Localized: Log in
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19057374027776
+    m_Localized: Email id
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19330033147904
+    m_Localized: Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19710276165632
+    m_Localized: Find My Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20375660552192
+    m_Localized: Auto Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18632268734464
+    m_Localized: login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21079661895680
+    m_Localized: 'Login '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23663571263488
+    m_Localized: OK man coloring game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24453560033280
+    m_Localized: Character coloring game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30257700823040
+    m_Localized: Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38075724095488
+    m_Localized: Test@gmail.com
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39696096976896
+    m_Localized: Background Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40012884369408
+    m_Localized: sound effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40504725233664
+    m_Localized: Contact us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40860800671744
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41322073448448
+    m_Localized: "\uBE44\uBC00\uBC88\uD638 \uBCC0\uACBD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42155833974784
+    m_Localized: "\uD0C8\uD1F4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42527583526912
+    m_Localized: KOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10595244072960
+    m_Localized: Verification confirmed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62181328707584
+    m_Localized: OKman Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62827297660928
+    m_Localized: SPRING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63027248521216
+    m_Localized: AUTUMN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76244423172096
+    m_Localized: SUMMER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77005110534144
+    m_Localized: WINTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 289297060225024
+    m_Localized: loading...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323276027092992
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 335323817205760
+    m_Localized: Are you sure you want to delete them all ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 335924403789824
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336231053549568
+    m_Localized: This feature is under in Prograss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336371386572800
+    m_Localized: ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337290396327936
+    m_Localized: Saving Your Drawing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 338031898943488
+    m_Localized: ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 338294156189696
+    m_Localized: Are you sure you want to delete all the colored content?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 338477430497280
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 342104018673664
+    m_Localized: ENG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1350281732448256
+    m_Localized: essential
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1350438762995712
+    m_Localized: essential
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1350683571937280
+    m_Localized: Select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1371762961047552
+    m_Localized: OK man coloring game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1372449719607296
+    m_Localized: Character coloring game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1376176841056256
+    m_Localized: villain fairy tale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1377568439820288
+    m_Localized: 'What if
+
+      toon'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1753057209769984
+    m_Localized: Verification number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1754597815377920
+    m_Localized: "Verification confirmed\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2069257722683392
+    m_Localized: SIGNUP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2426566432940032
+    m_Localized: My Sticker book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2427421768966144
+    m_Localized: "Character playing\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2428239255592960
+    m_Localized: "User name\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2785852010946560
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2786579798188032
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2870753875877888
+    m_Localized: Choose 5 characters!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2873657181495296
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3182814925316096
+    m_Localized: Number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3183182216323072
+    m_Localized: Hangeul
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3183417797795840
+    m_Localized: Alphabet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3194700500721664
+    m_Localized: Words Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3201315849265152
+    m_Localized: Birth of Godzilla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3283642247962624
+    m_Localized: Get Otp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4246637945970688
+    m_Localized: My Story Book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4249388016885760
+    m_Localized: Enter up to eight characters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4250328258207744
+    m_Localized: Please enter the subject
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4277031592419328
+    m_Localized: Draw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4277385725894656
+    m_Localized: Add pages
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4972571367989248
+    m_Localized: Toon Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5402052104708096
+    m_Localized: Sang Sang Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5743388783697920
+    m_Localized: Tree Frog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5881060365852672
+    m_Localized: Please enter your email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5881256210489344
+    m_Localized: Please enter a six-digit verification number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5881479854972928
+    m_Localized: Please enter a password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5882041346449408
+    m_Localized: Please enter your password again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5886952847073280
+    m_Localized: Villain fairy tale coloring pages
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6854593258610688
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9046242973868032
+    m_Localized: Enter Email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9046391984906240
+    m_Localized: Enter Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9288792351596544
+    m_Localized: Tale Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9292124218613760
+    m_Localized: Get sticker book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9419616107520000
+    m_Localized: OK man coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9420048905166848
+    m_Localized: Character coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9420293974155264
+    m_Localized: Tale Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9420516104495104
+    m_Localized: What if Toon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9420714813841408
+    m_Localized: Toon Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9420921878241280
+    m_Localized: Words Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9745286792634368
+    m_Localized: Saving Your Drawing...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9861523547774976
+    m_Localized: Are you sure you want to delete all the colored content?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9865172793581568
+    m_Localized: Are you sure you want to delete all the colored content?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9966950935584768
+    m_Localized: Should, I download it as PDF?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000118589841408
+    m_Localized: This feature is in under development
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10437139355557888
+    m_Localized: Download
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29984724678610944
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29986466791165952
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29986729123909632
+    m_Localized: Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29989340212367360
+    m_Localized: Finish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29989647776485376
+    m_Localized: 'Agreements are required
+
+      for you to join our service!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29997639259394048
+    m_Localized: I agree all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29997841315794944
+    m_Localized: "I have read and agreed to the\r OK7OK7\u2019s Terms& Conditions."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29997954423590912
+    m_Localized: "I have read and agreed to the\r OK7OK7\u2019s Privacy Policy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29998390132084736
+    m_Localized: "I subscribe to advertising\r and marketing services."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29999432873807872
+    m_Localized: Email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29999544605872128
+    m_Localized: Phone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30000521845149696
+    m_Localized: Email
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30000633581408256
+    m_Localized: 'Verification
+
+      code'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30000802993541120
+    m_Localized: Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30000875739549696
+    m_Localized: Confirm Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30001085924511744
+    m_Localized: Request Code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30007941434707968
+    m_Localized: You can get sticker book if it is <color=orange>approved</color>
+      after reviewing the sticker book
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30008534798700544
+    m_Localized: '! You have to color all 60 villians.
+
+      ! You might not get
+      approval if you paint it lightly.
+
+      ! If approved, we will give you a
+      Villian-Bubuti-Bubuti seal.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30355635189583872
+    m_Localized: Enter your email address.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30355806610788352
+    m_Localized: Verification Code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30356064174608384
+    m_Localized: Enter your password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30356163495727104
+    m_Localized: Confirm password.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30356249294409728
+    m_Localized: Required
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30356499950211072
+    m_Localized: Optional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30356819153522688
+    m_Localized: Required
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30377445746544640
+    m_Localized: E-mail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30377592882728960
+    m_Localized: Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30379982897811456
+    m_Localized: Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30380123285360640
+    m_Localized: Forgot password?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30380301627166720
+    m_Localized: Auto-Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30380461274959872
+    m_Localized: Please write email address
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30380665122328576
+    m_Localized: Please write password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30398351143342080
+    m_Localized: OKman Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30401245276016640
+    m_Localized: OKman Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30401792376836096
+    m_Localized: OKman Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30403691826122752
+    m_Localized: Alphabet coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30403925700513792
+    m_Localized: Hangeul coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30404250306088960
+    m_Localized: Number Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30404925517729792
+    m_Localized: OKman Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30411507085348864
+    m_Localized: 'Only for me
+
+      making picture books'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30413643718332416
+    m_Localized: Tree frog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30413731362508800
+    m_Localized: Rabbit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30415384023142400
+    m_Localized: Enter title here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30418407432654848
+    m_Localized: Tree frog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30418777504485376
+    m_Localized: share through
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30419015942279168
+    m_Localized: Kakao talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30419321690263552
+    m_Localized: copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30419564624351232
+    m_Localized: Link
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30420352247533568
+    m_Localized: Byeoljubujeon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30425926435606528
+    m_Localized: Log out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30427581105311744
+    m_Localized: Share
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30433498089656320
+    m_Localized: Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30434011199836160
+    m_Localized: Cellphone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30434310874468352
+    m_Localized: Zip code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30434419418861568
+    m_Localized: Address
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30434602827386880
+    m_Localized: Please do not enter more than 11.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30435072992088064
+    m_Localized: Find Address
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30435647842422784
+    m_Localized: Submit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30436284416135168
+    m_Localized: Enter title here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30436600696016896
+    m_Localized: Enter title here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30439419595460608
+    m_Localized: Background music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30439576097525760
+    m_Localized: Sound Effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30439755345301504
+    m_Localized: Contact Us
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30439926875557888
+    m_Localized: Change Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30440153867096064
+    m_Localized: Delete Account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30472204167155712
+    m_Localized: Starfish Penetration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30472422409375744
+    m_Localized: Next episode>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30492625356722176
+    m_Localized: Coloring competition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30493652826984448
+    m_Localized: Child's gender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30493867508240384
+    m_Localized: Boy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30494001289760768
+    m_Localized: Girl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30494121846640640
+    m_Localized: Child's name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30494249353482240
+    m_Localized: Child's age
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30494396393197568
+    m_Localized: ' '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30495270217715712
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30665166880772096
+    m_Localized: 'Change
+
+      password'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30665294953844736
+    m_Localized: Current Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30665646298107904
+    m_Localized: New Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30665841320660992
+    m_Localized: Confirm Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30666235446824960
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30666576229830656
+    m_Localized: Enter your current password.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30666834028531712
+    m_Localized: Enter your new password.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30667003507773440
+    m_Localized: Enter your new password again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30667910320492544
+    m_Localized: Change Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30668017661120512
+    m_Localized: Are you resigning...?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30668132178202624
+    m_Localized: reason for withdrawal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30668235391635456
+    m_Localized: password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30668835210661888
+    m_Localized: Please enter a password.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30669567808770048
+    m_Localized: Coloring Contest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30671375465713664
+    m_Localized: "Should I download\n it as a PDF?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30671514834046976
+    m_Localized: Download
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30671708959019008
+    m_Localized: Are you sure you want to unsubscribe?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30671829704642560
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30671943047319552
+    m_Localized: Download PDF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30673246473424896
+    m_Localized: Spring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30673524031492096
+    m_Localized: Summer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30674106637094912
+    m_Localized: Autumn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30674336250073088
+    m_Localized: Winter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30674437383131136
+    m_Localized: 60 villain characters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30674741122043904
+    m_Localized: Number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30674961541107712
+    m_Localized: Alphabet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30675058073014272
+    m_Localized: Korean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30675217926328320
+    m_Localized: Loading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30675350030127104
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30679566194839552
+    m_Localized: "My own \nsticker book"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30679878615961600
+    m_Localized: "My own \nsticker book"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30679940993650688
+    m_Localized: The results of the sticker book screening...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30680616612139008
+    m_Localized: Approval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30680710166089728
+    m_Localized: It may take up to 2 weeks to ship.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30681065402667008
+    m_Localized: "My own \nsticker book"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30681151503339520
+    m_Localized: The results of the sticker book screening...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30681281694535680
+    m_Localized: Rejected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30681409771802624
+    m_Localized: 'Reason: Insufficient coloring'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30681503724212224
+    m_Localized: Go to sticker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30690623533617152
+    m_Localized: Character Coloring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30715376587771904
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30715544699670528
+    m_Localized: Saving picture...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30715901890793472
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30716009030094848
+    m_Localized: This feature is under development.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30716112411299840
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30722846332817408
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30722994194616320
+    m_Localized: 'Are you sure you want to
+
+      delete all your works?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30723134737354752
+    m_Localized: 'the painted content
+
+      Are you sure you want to delete all?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30735560434257920
+    m_Localized: Verified.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30784073624981504
+    m_Localized: copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30784111113670656
+    m_Localized: Link
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30784157351677952
+    m_Localized: share through
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30784190100803584
+    m_Localized: Kakao talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34774270389784576
+    m_Localized: Edit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36850142022209536
+    m_Localized: Forgot password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36850238763831296
+    m_Localized: 'We will send you a temporary password
+
+      to the email address
+      you entered
+
+      when you joined. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36850419488002048
+    m_Localized: Enter your email address.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36850623192764416
+    m_Localized: Send
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36921509929291776
+    m_Localized: Set your password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36921729853427712
+    m_Localized: Please enter new password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36921891715813376
+    m_Localized: Set the password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30437189173645312
+    m_Localized: share through
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30437241883463680
+    m_Localized: Kakao Talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30437067706601472
+    m_Localized: copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30437124543614976
+    m_Localized: Link
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824184626483200
+    m_Localized: Delete account?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824307142103040
+    m_Localized: Tell us why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824370291544064
+    m_Localized: Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824457092665344
+    m_Localized: CONFIRM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824610641940480
+    m_Localized: Enter your password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40824912027848704
+    m_Localized: Delete Account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40944871894683648
+    m_Localized: Delete Account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877041079783424
+    m_Localized: "Child's gender\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877344453791744
+    m_Localized: Boy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877468303200256
+    m_Localized: Girl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877627586088960
+    m_Localized: Child's name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877752442130432
+    m_Localized: Child's age
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45877976149528576
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45878334611525632
+    m_Localized: ' '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46975876673835008
+    m_Localized: Sign up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47708920275800064
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,280 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-English (en)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-English (en)
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 691bb6851a84f194686f9595fc45d85d
+  m_SerializeEntries:
+  - m_GUID: 4245b65ab68ef634aa5386c8cd69875f
+    m_Address: Board-png-707-275
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: b29ceddfdc455ce48a1f8ce22749a24e
+    m_Address: Delete
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 4c5a163f6151f974f892ee0d76a68252
+    m_Address: Group (10)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: db7832998efc46845b127fbb2cca7436
+    m_Address: red_trainbox
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 7b2794a04f9ec4d4c98e3df43be9f6ee
+    m_Address: green_trainbox
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 00892705a889de94eb5f7ee6e210577f
+    m_Address: purple_trainbox
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 8d51103bd62175b4a8f35a15e41d0a0e
+    m_Address: Orange gate
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 2c02c62794e828844814ff1361e820d9
+    m_Address: Session button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 993180a323c150346bd721accc706913
+    m_Address: LoginButton
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 7026080b6882901408ff4eb0aae2046f
+    m_Address: Green Button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: b7fa38f26bea5144bba40fbd6ff73bd2
+    m_Address: Blue Button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 10713368d8b4f9e4a8d347ac5054feed
+    m_Address: OKman Coloring fall
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 6f2da8e11b8bcf24a8aaa20f095a40a0
+    m_Address: OKman Coloring winter
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 47554ff8421e83a4296ff237c55733dc
+    m_Address: Letter Coloring - alphabet
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 536102acbb3598c4a9a6beaf517de389
+    m_Address: Letter Coloring - Korean
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 190ac04f723a02746a7d3d2d6148ada3
+    m_Address: Letter Coloring - number
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: dcda7b6ef6e02c84f86cde9ebc8d41e0
+    m_Address: OKman Coloring summer
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 2f8afe1559d869546b7be1b10dd2a132
+    m_Address: Villain Fairy tale coloring
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: ba2e3cdb5b8412f419bd2fc996ff27db
+    m_Address: BookPurpleEng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 79d0197e5140d9f46ba1dea3e053f0d4
+    m_Address: BookGreenEng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: c5975a0aa6ce1cf4cbdf76fd1792bd4c
+    m_Address: BookBlueEng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 10a3d74190054654fa487f986cd9d8b5
+    m_Address: Paint Icon
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 63eec64943e48c244a1d2d2dd2aa3aca
+    m_Address: Add Button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 38f4c0426098c3244bfef2cb89f4a23f
+    m_Address: Letter Coloring
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: e81d7e8a33fff2c47a967f50f7f41964
+    m_Address: Green button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: e873148cb195a1e4b86dcb423541ee4b
+    m_Address: Orange btn
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: bd006c0da9f35954286eb45d7e30daae
+    m_Address: GreenBook
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 11b1bdc98363b1a4aa1c83fc415ce99f
+    m_Address: yellowBook
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 54c1db0b435b124469df922e3a55e520
+    m_Address: purpleBook
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: bf22e2a7e575ceb4ca2cd2d660ca1996
+    m_Address: Green Long Button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 319f89259b6e4f84a9fdd4caf43038c0
+    m_Address: Group 2 (1)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: f5ecb52f3e3791f419f47a9854c2a0a6
+    m_Address: Blue Circl3e
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 2daedb500e672a74a999d8151d0aa806
+    m_Address: Watch sang sang toon
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: f738a4fd02b29054c8ab4c11d6130abb
+    m_Address: Group 476
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: b14f2a7f31211ed4f9806f92c32835ed
+    m_Address: Group-165-(1)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 62e7664097ad54c4788bea493247bac6
+    m_Address: Group-12
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: d29da47133a9eeb4c9adedbfd4d69cb6
+    m_Address: Group-923
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 8676887706cda5246a595be664b52b7e
+    m_Address: Group-924
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 0eaab42a36bfc244f8d74592ee5d8e38
+    m_Address: Group-926
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 3fb1524dccc9ae14ab3634bd48db3fe4
+    m_Address: "btn-\uC22B\uC790-(2)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 1ce8049ad2f00cf4e9a4f31f67999c80
+    m_Address: "btn-\uC54C\uD30C\uBCB3-(2)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 331725624ef7317498f3474d901375b4
+    m_Address: characters Coloring
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 6643ab9ba7630874d88ead1cd48facd7
+    m_Address: EnglishLogo
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 3f860a86233a5b54f87d1e97ee51ff94
+    m_Address: GreeEng_0
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 6a89e967317794d4c9dcbccc1f72be70
+    m_Address: EnglishButton_Lang
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 7c19f99a811207641b0002b7be12c9a7
+    m_Address: blue_trainbox
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 0e949a94247513e4db8c285b8d5774b7
+    m_Address: testPNG
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: e10d53d99ac18594bb84f5ba076bcf3e
+    m_Address: "btn-\uD55C\uAE00-(2)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 5b4b087c2c3a88a41ad0b027a1f8a000
+    m_Address: IBMPlexSansKR-Medium SDF
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: 53c52ce3d3730734d9cc8011fab8c50a
+    m_Address: TalkButtonEng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  - m_GUID: b03958452c920ca46b4ba4a5753ed7ff
+    m_Address: CopyLinkEng
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 003add35f8d8b3a41a85231858f6d6b1, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7a5dbe386b513d14f8f858ea0c67f84c, type: 2}
+    - {fileID: 11400000, guid: 48fde3f2aa0062442a8a8eb45ce4dc00, type: 2}

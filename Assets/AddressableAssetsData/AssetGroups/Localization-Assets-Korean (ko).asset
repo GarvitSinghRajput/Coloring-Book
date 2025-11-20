@@ -1,0 +1,350 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Korean (ko)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Korean (ko)
+  m_Data:
+    m_SerializedData: []
+  m_GUID: a23834fbd156d5c43ad9fee69879ed02
+  m_SerializeEntries:
+  - m_GUID: 1b43c14d9af5bc8429894d91e6ce0b1b
+    m_Address: Join
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 37a5c0b2cc89beb45866fdd9ca6c37c3
+    m_Address: login -1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 707c66b529beefa46b1a4602ca25fa25
+    m_Address: "btn-\uB85C\uADF8\uC778"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: e5a9b01ecc94ff24eb67447d75f9d085
+    m_Address: "\uC74F\uB9E8\uC0C9\uCE60\uB180\uC774"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 386dbe35bd94ac74d9b99a4f5b3222ca
+    m_Address: "\uCE90\uB9AD\uD130\uC0C9\uCE60\uB180\uC774 (1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 020c9dd86954fe54080fb013acd4ccec
+    m_Address: "\uBE4C\uB7F0\uB3D9\uD654\uC0C9\uCE60\uB180\uC774"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 25ab4290c620402488861f657f86e21d
+    m_Address: "\uC0C1\uC0C1\uD230\uBCF4\uB7EC\uAC00\uAE30"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 7365507eec134824084a1a62edc6154f
+    m_Address: Box4
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: db254c87d0a94314986efab4db4c3f43
+    m_Address: Box5
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 733a658d7a394d9479ec8d30a841cc84
+    m_Address: Group 474
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: b6ef0475d7f2dfc439f5025139de68fd
+    m_Address: Group 165 (2)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6f749549a7e72c84aaa65490672cd71a
+    m_Address: Group 17
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: dd0ad37d11b37f14ea7bfadb286913ce
+    m_Address: Group 16
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 94dd70074f09be84f970a057ba1f1d96
+    m_Address: Group 15
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 184695db835bc4742bfd196660f6cbb8
+    m_Address: Group 473
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 34aeb3539a2ee3c49a858586eba1b264
+    m_Address: Group 471
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 00f4ec8ebffa758418872a3a33abb5a9
+    m_Address: Group 470
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: df3b6b01cb5db1c4db97fe241ba94e5a
+    m_Address: Group 467
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 40cb2d2bb8fd1bb4e9a034b2edf7073b
+    m_Address: Group 466
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 29de0e7662d033e4fb9a0a7ff9664c51
+    m_Address: Group 469
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 30ef3238353df0c489ff718ed25b3354
+    m_Address: Group 472
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6dd4c11982a877b4f8c7a0cbb7590f7b
+    m_Address: Group 461
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 5f98607c11277bc46a9e63eb2d5ed7da
+    m_Address: BookPurpleKorean
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 20b145228065ba64181dc7d682867584
+    m_Address: BookGreenKorean
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6055b7aad684ec64ab45bcb3fd7c0da2
+    m_Address: BookBlueKorean
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: e340873b64f42cb4ab4b1b5a889a42bf
+    m_Address: Group 5
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 73cd16a29ce36ad459dc4df0c5d5b037
+    m_Address: My-story-book-+
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: ab795df65446d6a40af8b17736fd709e
+    m_Address: Group 468
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: f418389250950c4478bcaee89e2aa279
+    m_Address: button_finsh_yellow
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 1ec117c0a7f6eaa47b3402fec63e9ca3
+    m_Address: Layer_1-2
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: ec5db40791464c042a6b1e0d4472327f
+    m_Address: Layer_1-2 (1)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: c56ff339840ab514f89da8fb32e53539
+    m_Address: Book 1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 0963ff57090c5964eaa7db4199773e76
+    m_Address: Book 2
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: a9bacfa89c787de4fbbd7cd38b986c84
+    m_Address: Book 3
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: af5c2da9771df5a4897cfde569473ac2
+    m_Address: Logout
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 0c50da36584974b4cab1bb6ce19f6513
+    m_Address: Stiker-book-Button (1)_0
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: bd870d37c3c507449869daf5b84386e8
+    m_Address: Write-down-Button_0
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: a51e63b0cc147484388e261ca72e2068
+    m_Address: Story_Book-Next-button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 511cfa64c5d31004bb5a88836a4893be
+    m_Address: Group 54 (1)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 4c3ba25dca04bb04194dd96f363efd35
+    m_Address: setting1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: a9a13df5fbb6d62468ae564a2b6e6b90
+    m_Address: Group 462
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 9c8cde534b03fcd49a780b11f35a2b40
+    m_Address: Group 476 (1)
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: e6d55b4c36cc75b40965f96c8e772f27
+    m_Address: name-plat
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 26ce74cf92adac74fb6c6070c651370b
+    m_Address: Button
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: cdc3216756c69764e9767d59bb3c124a
+    m_Address: Heading
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: d1615d7b6286333488bd561a56da1b6a
+    m_Address: Heading (1)_0
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6cac1c9d59f3033468370568bab69ebe
+    m_Address: Button (4)_0
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6dc05a3088c2d364181cd2e7f42193bc
+    m_Address: book
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6efac9c17671c42448b995e9897d83b9
+    m_Address: "btn-\uBD04-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: c0b4c803e93a021478c3094ec649c72d
+    m_Address: "btn-\uC5EC\uB984-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 8b0d9fe062c4b414687de0247cc69c9a
+    m_Address: "btn-\uAC00\uC744-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: f2ef7442ae1af9c4a84b8a4f61ca5b85
+    m_Address: winter
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 92b56fcdc9a62794ab25f757eae4c3d1
+    m_Address: Group-926-22
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 0e46880cc2dc6564fbcec93a77ede81f
+    m_Address: "btn-\uC22B\uC790-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: c32971a9a045cd843b62d33d28c453e4
+    m_Address: "btn-\uC54C\uD30C\uBCB3-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 4c5a1c718dce3924e8743200be50536c
+    m_Address: Group 460
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 217b59e6c93fb7e4f993576e9fa12965
+    m_Address: LOGO (updated) 0913
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: f618ac821c9563a41beddd8a493a39a5
+    m_Address: "\uADF8\uB8F9 1715 (2)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 671e1a9242cdf774b83260efb6822546
+    m_Address: KoreanButton_Lang
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: f0525b2b0ba46ec4791755e4824153bb
+    m_Address: Stiker-book-Button (1)_1
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 1fa542e44cf45934182cb98b7b0fb28b
+    m_Address: "btn-\uACA8\uC6B8-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: c2937bec528405747a6c96441155f09f
+    m_Address: "btn-\uD55C\uAE00-(1)"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 5f97fcef8bf0e994d9a96a62f8b1ff8e
+    m_Address: GyeonggiTitleMedium SDF
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 8b2bd7d7e4bc280489d4d49d4d688a3e
+    m_Address: TalkButtonkor
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  - m_GUID: 6819fc23f29bbe145874d972e743c0ed
+    m_Address: CopyLinkKo
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ko
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 003add35f8d8b3a41a85231858f6d6b1, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6e056a38e0dbfc045934a4447f6a733b, type: 2}
+    - {fileID: 11400000, guid: c8e1cf72271c536458e8bdf0193713f6, type: 2}

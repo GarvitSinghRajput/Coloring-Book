@@ -1,0 +1,10 @@
+{
+  "displayName": "Webmobril Event System",
+  "name": "com.webmobril.eventsystem",
+  "version": "1.0.5",
+  "unity": "2019.2",
+  "description": "Event system used in games",
+  "keywords": [],
+  "category": "Libraries",
+  "type": "library"
+}

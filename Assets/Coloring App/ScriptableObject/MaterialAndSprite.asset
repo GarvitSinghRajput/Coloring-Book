@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3943a8531a6447a7bd477b46270cbee3, type: 3}
+  m_Name: MaterialAndSprite
+  m_EditorClassIdentifier: 
+  DrawingMaterialHolder:
+  - Key: Crayon
+    Material: {fileID: 2100000, guid: 938dbc456f881cc468a42af961c47fb1, type: 2}
+  - Key: Normal
+    Material: {fileID: 2100000, guid: bf12147c1f604ad4eb53d18d25d3761a, type: 2}
+  - Key: Water
+    Material: {fileID: 2100000, guid: afc015bccca32b649a795e0df7baf3e8, type: 2}
+  SpriteData:
+  - Key: 1
+    sprite: {fileID: 21300000, guid: 80a43462e7182fc44983c428a9a714fa, type: 3}
+  - Key: 2
+    sprite: {fileID: 21300000, guid: 9ad10b4e04f55e84f8774a79e73bb9b4, type: 3}
+  - Key: 3
+    sprite: {fileID: 21300000, guid: a86d619c000922941a808e74cdcdd09c, type: 3}
+  - Key: 4
+    sprite: {fileID: 21300000, guid: c7a77958ff58300458ef8869800aba43, type: 3}
+  - Key: 5
+    sprite: {fileID: 21300000, guid: 2357c8bbd4fb56449b0fddfbcbd338b8, type: 3}
+  - Key: 6
+    sprite: {fileID: 21300000, guid: 9d4c43486d5bef04f8eba0a6e572ce3f, type: 3}
+  - Key: 7
+    sprite: {fileID: 21300000, guid: e61759afc0b9a014e9413100547c71a9, type: 3}
+  - Key: 8
+    sprite: {fileID: 21300000, guid: 324f35cb08c8ff347b9349c3ccae3544, type: 3}
+  - Key: 9
+    sprite: {fileID: 21300000, guid: e1026d649442a4c4d92affbfa5b13e6f, type: 3}
+  - Key: 10
+    sprite: {fileID: 21300000, guid: 2e08df43e4b69654ea500b9332cc4b2f, type: 3}
+  - Key: 11
+    sprite: {fileID: 21300000, guid: 1de235f2428d207449177edf276f131b, type: 3}
+  - Key: 12
+    sprite: {fileID: 21300000, guid: f70511ef7d5069c469adf332944eb429, type: 3}
+  - Key: 13
+    sprite: {fileID: 21300000, guid: 6dfd30c027a387544b0ca7279b1b1af8, type: 3}
+  - Key: 14
+    sprite: {fileID: 21300000, guid: c5b5cc140ceef7442b69d1a971760f3c, type: 3}
+  - Key: 15
+    sprite: {fileID: 21300000, guid: 74a27eb47ce09074d8646147f057f48f, type: 3}
+  - Key: 16
+    sprite: {fileID: 21300000, guid: ded67a94b54deeb4f932179c876cbc93, type: 3}
+  - Key: 17
+    sprite: {fileID: 21300000, guid: 4d5ce4a41d6fdde4ba1d4c67700b2ede, type: 3}
+  - Key: 18
+    sprite: {fileID: 21300000, guid: ba14e58a4f34dc34ba9e57a186d6ad3f, type: 3}
+  - Key: 19
+    sprite: {fileID: 21300000, guid: a71b597d18c93ba4a8b44a3c7540de13, type: 3}
+  - Key: 20
+    sprite: {fileID: 21300000, guid: cdae92b3a512a8240be0fe5d2ad8e97a, type: 3}
+  - Key: 21
+    sprite: {fileID: 21300000, guid: 0d2a7edfd055acc4591e1db7b09fa9b9, type: 3}
+  - Key: 22
+    sprite: {fileID: 21300000, guid: b851bcfc038674d4fb92598556b8d46a, type: 3}
+  - Key: 23
+    sprite: {fileID: 21300000, guid: 7cc9a620611373f4790dff777e886a72, type: 3}
+  - Key: 24
+    sprite: {fileID: 21300000, guid: 60ff55008fefc6c43b75b0d7c298cd17, type: 3}
+  - Key: 25
+    sprite: {fileID: 21300000, guid: fea78cb1ebdac9747abd4720df970c85, type: 3}
+  - Key: 26
+    sprite: {fileID: 21300000, guid: 17eebea8ac6cd3e4096c2b24b0dd4711, type: 3}
+  - Key: 27
+    sprite: {fileID: 21300000, guid: e3f586dfb5c63464ba6f4147030330e7, type: 3}
+  - Key: 28
+    sprite: {fileID: 21300000, guid: dfa6c386b41bc1e45a3bd659928aa6a9, type: 3}
+  - Key: 29
+    sprite: {fileID: 21300000, guid: e827f5c894b1dd6419c88756bdbcd599, type: 3}
+  - Key: 30
+    sprite: {fileID: 21300000, guid: 68a8e4a39e769ee47821ac1029968ef5, type: 3}
+  - Key: 31
+    sprite: {fileID: 21300000, guid: 87be30b28b4d47245b99ec08d0ec31c2, type: 3}
+  - Key: 32
+    sprite: {fileID: 21300000, guid: 8427402a981a1064ca98430e154b35d8, type: 3}
+  - Key: 33
+    sprite: {fileID: 21300000, guid: 39af226cddbc644449e1d5488920077a, type: 3}
+  - Key: 34
+    sprite: {fileID: 21300000, guid: f293250a54eedee4c8bd68b0740fa544, type: 3}
+  - Key: 35
+    sprite: {fileID: 21300000, guid: f1741f05df557c94fa324acb2e2c2c78, type: 3}
+  - Key: 36
+    sprite: {fileID: 21300000, guid: 1648ca0ca87ab2b4c9dab1b48f664aa1, type: 3}
+  - Key: 37
+    sprite: {fileID: 21300000, guid: 18abcd980595f2249ad5ecb92c2c3440, type: 3}
+  - Key: 38
+    sprite: {fileID: 21300000, guid: 712887d7fe9f9bc4b9992b2d3a99cbc0, type: 3}
+  - Key: 39
+    sprite: {fileID: 21300000, guid: 4e2ba7ca3dee9794eb0ffbcb14723d89, type: 3}
+  - Key: 40
+    sprite: {fileID: 21300000, guid: f21dbe3f89426d64591f6d1186c86ea2, type: 3}
+  - Key: 41
+    sprite: {fileID: 21300000, guid: d8e8bb2e63a67794b96b985d805eae9c, type: 3}
+  - Key: 42
+    sprite: {fileID: 21300000, guid: c241b15a9512eb249bad371659d6ca17, type: 3}
+  - Key: 43
+    sprite: {fileID: 21300000, guid: 30cd37f6cdc0cc444bdf67ccf68b217b, type: 3}
+  - Key: 44
+    sprite: {fileID: 21300000, guid: b86e31e81ef2f8a4db9bfb2025cae00f, type: 3}
+  - Key: 45
+    sprite: {fileID: 21300000, guid: bedb53e0540a5eb44abe4d717536c7f8, type: 3}
+  - Key: 46
+    sprite: {fileID: 21300000, guid: cb3e5a34f7945bb48a6b38e203d60caf, type: 3}
+  - Key: 47
+    sprite: {fileID: 21300000, guid: 9367e57ad68302d4cac7d625080052ba, type: 3}
+  - Key: 48
+    sprite: {fileID: 21300000, guid: e5ba1978291248446a352afd2c713934, type: 3}
+  - Key: 49
+    sprite: {fileID: 21300000, guid: 2135aa01fca9c2d4da630ef3b3f58210, type: 3}
+  - Key: Brick
+    sprite: {fileID: 21300000, guid: a348a2ca15faf9d498bb7dbba1443236, type: 3}
+  - Key: Check
+    sprite: {fileID: 21300000, guid: 54ce885d51f57b8418bc14e67c0cc839, type: 3}
+  - Key: Diamond
+    sprite: {fileID: 21300000, guid: 212edf8975d2e0145b934a3643c0f5df, type: 3}
+  - Key: Dot
+    sprite: {fileID: 21300000, guid: 2f2ad81061adcd0458934a1d0cb12c12, type: 3}
+  - Key: Flower
+    sprite: {fileID: 21300000, guid: 1ecb02361aede504d94e77918c03ac45, type: 3}
+  - Key: Heart
+    sprite: {fileID: 21300000, guid: a8a961eabafda5244ba7a9ef5611a1d8, type: 3}
+  - Key: Tile
+    sprite: {fileID: 21300000, guid: a0ff9f74c1535dc4398464e3e5673542, type: 3}
+  - Key: Wave
+    sprite: {fileID: 21300000, guid: 5e9137470dc743e4a90f65eacf3b376b, type: 3}
+  - Key: Zibra
+    sprite: {fileID: 21300000, guid: 3089325bba45b2240a30f253bffe463e, type: 3}
+  - Key: Zigzag
+    sprite: {fileID: 21300000, guid: ae17189615fdc934e825b03f153c68e8, type: 3}

@@ -1,0 +1,689 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: image Table Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: image Table
+  m_TableCollectionNameGuidString: 080c62d2361eef34e9449b1b09534f64
+  m_Entries:
+  - m_Id: 33003409408
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38302005071872
+    m_Key: New Entry 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41953926844416
+    m_Key: New Entry 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45025180782592
+    m_Key: New Entry 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45588240928768
+    m_Key: New Entry 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46048364466176
+    m_Key: New Entry 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46175871307776
+    m_Key: New Entry 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46254359318528
+    m_Key: New Entry 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46344922730496
+    m_Key: New Entry 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52195309916160
+    m_Key: New Entry 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52529717579776
+    m_Key: New Entry 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54939890487296
+    m_Key: New Entry 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55287401156608
+    m_Key: New Entry 13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55421769879552
+    m_Key: New Entry 14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56346521636864
+    m_Key: New Entry 15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63203587919872
+    m_Key: New Entry 16
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64209482682368
+    m_Key: New Entry 17
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64552106987520
+    m_Key: New Entry 18
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66435613724672
+    m_Key: New Entry 19
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66712102244352
+    m_Key: New Entry 20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67381332807680
+    m_Key: New Entry 21
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68802040041472
+    m_Key: New Entry 22
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69115740426240
+    m_Key: New Entry 23
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75595457761280
+    m_Key: New Entry 24
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75679377395712
+    m_Key: New Entry 25
+    m_Metadata:
+      m_Items: []
+  - m_Id: 78915127742464
+    m_Key: New Entry 26
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80096776425472
+    m_Key: New Entry 27
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83560935985152
+    m_Key: New Entry 28
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84124281344000
+    m_Key: New Entry 29
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84512371904512
+    m_Key: New Entry 30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85965744377856
+    m_Key: New Entry 31
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87464419528704
+    m_Key: New Entry 32
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87536293122048
+    m_Key: New Entry 33
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87726680969216
+    m_Key: New Entry 34
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87906201374720
+    m_Key: New Entry 35
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89008724512768
+    m_Key: New Entry 36
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89142409564160
+    m_Key: New Entry 37
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97414873092096
+    m_Key: New Entry 38
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97923151433728
+    m_Key: New Entry 39
+    m_Metadata:
+      m_Items: []
+  - m_Id: 98704600600576
+    m_Key: New Entry 40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 99327366664192
+    m_Key: New Entry 41
+    m_Metadata:
+      m_Items: []
+  - m_Id: 99525342007296
+    m_Key: New Entry 42
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100406212956160
+    m_Key: New Entry 43
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101507901427712
+    m_Key: New Entry 44
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132597689094144
+    m_Key: New Entry 45
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134172486668288
+    m_Key: New Entry 46
+    m_Metadata:
+      m_Items: []
+  - m_Id: 135264549212160
+    m_Key: New Entry 47
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157277590392832
+    m_Key: New Entry 48
+    m_Metadata:
+      m_Items: []
+  - m_Id: 327240997408768
+    m_Key: New Entry 49
+    m_Metadata:
+      m_Items: []
+  - m_Id: 328548735258624
+    m_Key: New Entry 50
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330052242247680
+    m_Key: New Entry 51
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330960694939648
+    m_Key: New Entry 52
+    m_Metadata:
+      m_Items: []
+  - m_Id: 338106941706240
+    m_Key: New Entry 53
+    m_Metadata:
+      m_Items: []
+  - m_Id: 345798271832064
+    m_Key: New Entry 54
+    m_Metadata:
+      m_Items: []
+  - m_Id: 347734689714176
+    m_Key: New Entry 55
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348112147714048
+    m_Key: New Entry 56
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348299071066112
+    m_Key: New Entry 57
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348392725680128
+    m_Key: New Entry 58
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348754471817216
+    m_Key: New Entry 59
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348877419450368
+    m_Key: New Entry 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 348982511931392
+    m_Key: New Entry 61
+    m_Metadata:
+      m_Items: []
+  - m_Id: 352767216979968
+    m_Key: New Entry 62
+    m_Metadata:
+      m_Items: []
+  - m_Id: 356117350191104
+    m_Key: New Entry 63
+    m_Metadata:
+      m_Items: []
+  - m_Id: 380805803675648
+    m_Key: New Entry 64
+    m_Metadata:
+      m_Items: []
+  - m_Id: 445226462744576
+    m_Key: New Entry 65
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456115026923520
+    m_Key: New Entry 66
+    m_Metadata:
+      m_Items: []
+  - m_Id: 456263425593344
+    m_Key: New Entry 67
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10618635574317056
+    m_Key: MainMenu/UI Holder/Delete Account Canvas/Delete Account Pivot/Panel/Panel
+      /TellusWhyTxt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10618635758866432
+    m_Key: MainMenu/UI Holder/Delete Account Canvas/Delete Account Pivot/Panel/Panel
+      /TellusWhyTxt 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10618635805003776
+    m_Key: MainMenu/UI Holder/Delete Account Canvas/Delete Account Pivot/Panel/Panel
+      /Password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10618635838558208
+    m_Key: MainMenu/UI Holder/Delete Account Canvas/Delete Account Pivot/Panel/Panel
+      /Password 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24977167790641152
+    m_Key: New Entry 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24977337446043648
+    m_Key: New Entry 68
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24979746524237824
+    m_Key: New Entry 69
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24980103107186688
+    m_Key: New Entry 70
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24980476471545856
+    m_Key: New Entry 71
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24982258299965440
+    m_Key: New Entry 72
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24985976055533568
+    m_Key: New Entry 73
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24986074219024384
+    m_Key: New Entry 74
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items:
+    - rid: 7734230323374325761
+    - rid: 3186483080695119908
+    - rid: 3186483080695119911
+  m_KeyGenerator:
+    rid: 7734230323374325760
+  references:
+    version: 2
+    RefIds:
+    - rid: 3186483080695119908
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 10618635574317056
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 10618635805003776
+          m_TableCodes:
+          - en
+          - ko
+        m_TypeString: TMPro.TMP_FontAsset, Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral,
+          PublicKeyToken=null
+    - rid: 3186483080695119911
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 10618635758866432
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 10618635838558208
+          m_TableCodes:
+          - en
+          - ko
+        m_TypeString: UnityEngine.Material, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+    - rid: 7734230323374325760
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables,
+        asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1669277426688
+    - rid: 7734230323374325761
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 33003409408
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 38302005071872
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 41953926844416
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 45025180782592
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 45588240928768
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 46048364466176
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 46175871307776
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 46254359318528
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 46344922730496
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 52195309916160
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 52529717579776
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 54939890487296
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 55287401156608
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 55421769879552
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 56346521636864
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 63203587919872
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 64209482682368
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 64552106987520
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 66435613724672
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 66712102244352
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 67381332807680
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 68802040041472
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 69115740426240
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 75595457761280
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 75679377395712
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 78915127742464
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 80096776425472
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 83560935985152
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 84124281344000
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 84512371904512
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 85965744377856
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 87464419528704
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 87536293122048
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 87726680969216
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 87906201374720
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 89008724512768
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 89142409564160
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 97414873092096
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 97923151433728
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 98704600600576
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 99327366664192
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 99525342007296
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 100406212956160
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 101507901427712
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 132597689094144
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 134172486668288
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 135264549212160
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 157277590392832
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 327240997408768
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 328548735258624
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 330052242247680
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 330960694939648
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 338106941706240
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 345798271832064
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 347734689714176
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 348112147714048
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 348299071066112
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 348392725680128
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 348754471817216
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 348877419450368
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 348982511931392
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 352767216979968
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 356117350191104
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 380805803675648
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 445226462744576
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 456115026923520
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 456263425593344
+          m_TableCodes:
+          - ko
+          - en
+        - m_KeyId: 14530193157263360
+          m_TableCodes:
+          - en
+        - m_KeyId: 24977167790641152
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24977337446043648
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24979746524237824
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24980103107186688
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24980476471545856
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24982258299965440
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24985976055533568
+          m_TableCodes:
+          - en
+          - ko
+        - m_KeyId: 24986074219024384
+          m_TableCodes:
+          - en
+          - ko
+        m_TypeString: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null

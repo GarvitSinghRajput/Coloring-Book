@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeeba088e9734b52b7279b8b4a9691d7, type: 3}
+  m_Name: dragonfish
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: f64973bdfd7e62b4da7762810c9b3397, type: 3}
+  Name: dragonfish
+  EditedSprite: 
+  JsonData: 
+  StickerBook: {fileID: 21300000, guid: b73b8d1d13e9fa047aa42644bddd7b42, type: 3}
+  StickerName: "\uC6A9\uAC00\uB9AC"
+  Texture2D: {fileID: 0}
+  characterCardEng: {fileID: 0}
+  characterCardKor: {fileID: 0}
+  nameColor: {r: 1, g: 0.46274513, b: 0.023529414, a: 1}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeeba088e9734b52b7279b8b4a9691d7, type: 3}
+  m_Name: Kkaeo
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: 3be24914ad7fcfe43b0d7f78420c3c98, type: 3}
+  Name: Kkaeo
+  EditedSprite: 
+  JsonData: 
+  StickerBook: {fileID: 21300000, guid: a8fa99eda5457f441a834a721f4b003e, type: 3}
+  StickerName: "\uAE68\uC624"
+  Texture2D: {fileID: 0}
+  characterCardEng: {fileID: 0}
+  characterCardKor: {fileID: 0}
+  nameColor: {r: 0, g: 0.62352943, b: 0.93725497, a: 1}
